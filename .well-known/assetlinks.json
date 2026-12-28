@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.msingistudioofficial_afk.twa",
+      "sha256_cert_fingerprints": [
+        "9D:F6:7F:CC:AF:54:8F:BF:55:19:F7:CB:ED:58:4F:8C:F6:42:31:D4:76:B6:BD:29:5A:1E:9D:8F:99:CD:E4:16"
+      ]
+    }
+  }
+]
